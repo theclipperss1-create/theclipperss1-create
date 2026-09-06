@@ -131,6 +131,21 @@
 
 ---
 
+<div align="center">
+  <h3>🏆 GitHub Achievements</h3>
+  <p><em>Badge quest: 2026-09-06 — Pull Shark · YOLO · Quickdraw · Galaxy Brain</em></p>
+  <table>
+    <tr>
+      <td align="center"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.svg" width="70" alt="Pull Shark" /><br /><sub>Pull Shark</sub></td>
+      <td align="center"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.svg" width="70" alt="YOLO" /><br /><sub>YOLO</sub></td>
+      <td align="center"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.svg" width="70" alt="Quickdraw" /><br /><sub>Quickdraw</sub></td>
+      <td align="center"><img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.svg" width="70" alt="Galaxy Brain" /><br /><sub>Galaxy Brain</sub></td>
+    </tr>
+  </table>
+</div>
+
+---
+
 ### Connect
 
 <div align="center">
