@@ -136,10 +136,10 @@
   <p><em>Badge quest: 2026-09-06 — Pull Shark · YOLO · Quickdraw · Galaxy Brain</em></p>
   <table>
     <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/pull-shark-default.svg" width="70" alt="Pull Shark" /><br /><sub>Pull Shark</sub></td>
-      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/yolo-default.svg" width="70" alt="YOLO" /><br /><sub>YOLO</sub></td>
-      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/quickdraw-default.svg" width="70" alt="Quickdraw" /><br /><sub>Quickdraw</sub></td>
-      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/galaxy-brain-default.svg" width="70" alt="Galaxy Brain" /><br /><sub>Galaxy Brain</sub></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/pull-shark.png" width="70" alt="Pull Shark" /><br /><sub>Pull Shark</sub></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/yolo.png" width="70" alt="YOLO" /><br /><sub>YOLO</sub></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/quickdraw.png" width="70" alt="Quickdraw" /><br /><sub>Quickdraw</sub></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/codeprovn/github-profile-achievements/main/images/achievements/default/galaxy-brain.png" width="70" alt="Galaxy Brain" /><br /><sub>Galaxy Brain</sub></td>
     </tr>
   </table>
 </div>
